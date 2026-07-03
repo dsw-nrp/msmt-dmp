@@ -4,6 +4,7 @@
 {%- set data = obj.result -%}
 {%- import "src/macros.html.j2" as macros with context -%}
 {%- import "src/globals.j2" as globals with context -%}
+{%- set msmt_logo = assets("static/EU+MSMT_en_color.svg") -%}
 <!DOCTYPE HTML>
 <html lang="en">
   <head>
@@ -17,6 +18,15 @@
     </style>
   </head>
   <body>
+
+    <!-- Záhlaví -->
+    <div class="myHeader">
+        <img src="{{ msmt_logo.src_value }}" alt="Logo">
+        <div class="header-text">
+           {{ data.meta.document.name }}
+        </div>
+    </div>
+
     <article class="dmp">
       {%- if macros.formatDetection() == "HTML_with_warnings" -%}
         {% include "src/content/validation.html.j2" with context %}
