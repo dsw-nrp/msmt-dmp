@@ -34,4 +34,4 @@ Contribute to the document template by adding new information, refining existing
 
 *Released*: 2026-07-13
 
-* Merged updates from release v1.0.0 of DSW Horizon Europe DMP
+* Merged updates from release v1.0.1 of DSW Horizon Europe DMP
